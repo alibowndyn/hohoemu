@@ -3,6 +3,13 @@ My Bachelor's thesis project.
 
 This project is an educational tool designed to help students learn x86-64 assembly programming by providing an interactive GUI. It uses the Unicorn CPU emulator framework to execute assembly code and offers a user-friendly GUI with debugging-like functionality. 
 
+# How to run
+
+After downloading the file, it'll need execute permission before it is able to be run.
+Use the following command: chmod +x ./hohoemu
+
+After this, you can run it either from a CLI or by double-clicking it in a file explorer.
+
 # Key features include:
   * Step-by-step execution of assembly code, allowing students to follow the program flow instruction by instruction
   * Visual indication of the current instructions to be executed
